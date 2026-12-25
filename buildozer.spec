@@ -1,7 +1,7 @@
 [app]
 title = BouncePulse
-package.name = bouncepulse
-package.domain = com.neeleshwarimehra
+package.name = BouncePulse
+package.domain = com.dreamindiainfotech
 
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json
