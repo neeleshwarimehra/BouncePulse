@@ -1,7 +1,7 @@
 [app]
 title = BouncePulse
 package.name = bouncepulse
-package.domain = com.example
+package.domain = com.neeleshwarimehra
 
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json
@@ -19,8 +19,8 @@ android.ndk = 25b
 android.accept_sdk_license = True
 android.archs = arm64-v8a,armeabi-v7a
 
-# Production release output: use "aab" for Google Play or "apk" for direct install
-android.release_artifact = apk
+# Production release output: "aab" is required for Google Play Store uploads
+android.release_artifact = aab
 android.debug_artifact = apk
 
 # Uncomment and set when signing a production release locally or in CI
